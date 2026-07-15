@@ -1,0 +1,4 @@
+interface:
+  display_name: "全球大学项目核验"
+  short_description: "Verify official university programs and admissions requirements"
+  default_prompt: "Use $verify-university-programs to verify a university program against official sources and write a sourced Chinese introduction."
